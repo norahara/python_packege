@@ -1,0 +1,4 @@
+[console_scripts]
+backup = tools.backup:main
+deploy = tools.deploy:main
+monitor = tools.monitor:main
